@@ -32,3 +32,5 @@ Perfil: @ckgestaocontabil.es · Metricool: marca 8306437, fuso America/Sao_Paulo
 - Dar opinião política; usar imagem de pessoas reais; copiar texto de notícia (escrever com palavras próprias).
 
 - Story: sem etiqueta/título pequeno no topo (o título já aparece grande no post). Gerado por ferramenta/story.js a partir do post.
+
+- Reels: ferramenta/reel.js (exemplo em ferramenta/exemplo-reel.json), sem música de terceiros. 1 por semana, terça ou quinta às 18h.

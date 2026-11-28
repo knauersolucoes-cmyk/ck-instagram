@@ -19,3 +19,5 @@
 | 21/12/2026 | Datas do Simples a partir de 2027 | — |
 | 24/12/2026 | Natal | — |
 | 31/12/2026 | Ano Novo | — |
+
+| 01/12/2026 | REEL: MEI 2027, 3 mudanças (limite 110 mil, 2 empregados, quem passou de 81 mil) | LC 238/2026, Res. CGSN 198/2026 (mesmas fontes do post de 28/11) |

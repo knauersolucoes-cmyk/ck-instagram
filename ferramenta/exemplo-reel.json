@@ -1,0 +1,8 @@
+{ "slug": "2026-12-01-reel-mei-2027",
+  "cenas": [
+    { "dur": 3, "tag": "MEI 2027", "grande": "3 mudanças que você precisa saber", "tam": 118 },
+    { "dur": 4, "tag": "1 · LIMITE", "grande": "O teto de faturamento sobe para", "ouro": "R$ 110 mil", "texto": "por ano, a partir de janeiro de 2027. Em 2028, R$ 140 mil." },
+    { "dur": 4, "tag": "2 · FUNCIONÁRIOS", "grande": "O MEI poderá ter até", "ouro": "2 empregados", "texto": "cada um recebendo 1 salário mínimo ou o piso da categoria." },
+    { "dur": 6.5, "tag": "3 · PASSOU DE R$ 81 MIL?", "grande": "Faturou até R$ 97.200 em 2026?", "texto": "Continua no MEI em 2027, mas paga o DAS sobre o excesso. Entre R$ 97.200 e R$ 110 mil, dá para pedir nova opção em janeiro." , "tam": 92}
+  ],
+  "fim": { "titulo": "Quer saber como fica o seu MEI?", "sub": "Fale com a CK Gestão Contábil pelo WhatsApp (link na bio)." } }
