@@ -33,4 +33,4 @@ Perfil: @ckgestaocontabil.es · Metricool: marca 8306437, fuso America/Sao_Paulo
 
 - Story: sem etiqueta/título pequeno no topo (o título já aparece grande no post). Gerado por ferramenta/story.js a partir do post.
 
-- Reels: ferramenta/reel.js (exemplo em ferramenta/exemplo-reel.json), sem música de terceiros. 1 por semana, terça ou quinta às 18h.
+- Reels: NÃO agendar sem o usuário pedir. Formato preferido: gravação de tela (site oficial) com a voz do usuário; Claude faz roteiro e edição (legendas, zoom, abertura/fechamento). reel.js/trilha.py ficam como alternativa animada.
