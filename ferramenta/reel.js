@@ -39,7 +39,7 @@ window.setT=t=>{els.forEach((e,i)=>{const k=Math.min(1,Math.max(0,(t-0.12-i*0.22
   await b.close(); fs.unlinkSync(path.join(D, '_reel.html'));
   fs.writeFileSync(path.join(tmp, 'l.txt'), lista.join('\n'));
   const total = todas.reduce((a, c) => a + c.dur, 0), final = path.join(out, s.slug + '.mp4');
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'l.txt'), '-f', 'lavfi', '-t', String(total), '-i', 'anullsrc=r=44100:cl=stereo',
-    '-c:v', 'copy', '-c:a', 'aac', '-shortest', '-movflags', '+faststart', final + '.tmp.mp4']);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'l.txt'), '-i', (execFileSync('python3', [path.join(D, 'trilha.py'), String(total), path.join(tmp, 't.wav')]), path.join(tmp, 't.wav')),
+    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', final + '.tmp.mp4']);
   fs.renameSync(final + '.tmp.mp4', final); console.log('ok', final);
 })().catch(e => { console.error(e); process.exit(1); });
