@@ -27,13 +27,5 @@ const post = `<div class="p escuro"><div class="pontos" style="top:70px;right:60
     await g.setViewport({ width: w, height: h }); await g.goto('file://' + f); await g.evaluate(() => document.fonts.ready); await new Promise(r => setTimeout(r, 300));
     await g.screenshot({ path: arq, type: 'jpeg', quality: 92 }); fs.unlinkSync(f); };
   const pj = path.join(out, s.slug + '.jpg'); await shot(post, 1080, 1350, pj);
-  const img = 'data:image/jpeg;base64,' + fs.readFileSync(pj).toString('base64');
-  await shot(`<div class="p escuro" style="height:1920px"><div class="pontos" style="top:90px;left:60px"></div><div class="pontos" style="top:90px;right:60px"></div>
-    <div style="position:absolute;top:120px;left:0;right:0;text-align:center"><div class="tag">${esc(s.storyTag || s.tag)}</div></div>
-    <div style="position:absolute;top:250px;left:60px;right:60px"><img src="${img}" style="width:960px;height:1200px;object-fit:cover;border-radius:28px;box-shadow:0 30px 70px #0008;display:block"></div>
-    <div style="position:absolute;top:1490px;left:0;right:0;text-align:center;font-size:40px;font-weight:800;color:#fff">Confira o post completo no nosso perfil</div>
-    <div style="position:absolute;top:1555px;left:0;right:0;text-align:center;font-size:34px;font-weight:800;color:var(--ouro2)">@ckgestaocontabil.es</div>
-    <div style="position:absolute;left:0;right:0;bottom:0;height:200px;background:var(--ouro);display:flex;align-items:center;justify-content:center;gap:18px;font-size:34px;font-weight:900;color:var(--azul)"><img src="logo_ck.png" style="height:70px">CK Gestão Contábil</div></div>`,
-    1080, 1920, path.join(out, s.slug + '-story.jpg'));
-  await b.close(); console.log('ok', s.slug);
+  await b.close(); await require('./story')(pj, path.join(out, s.slug + '-story.jpg')); console.log('ok', s.slug);
 })().catch(e => { console.error(e); process.exit(1); });

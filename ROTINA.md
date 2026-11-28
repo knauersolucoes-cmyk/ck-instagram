@@ -30,3 +30,5 @@ Perfil: @ckgestaocontabil.es · Metricool: marca 8306437, fuso America/Sao_Paulo
 ## Proibido
 - Mexer no repositório do sistema (knauersolucoes-cmyk/contabil) ou no NFS-e Já.
 - Dar opinião política; usar imagem de pessoas reais; copiar texto de notícia (escrever com palavras próprias).
+
+- Story: sem etiqueta/título pequeno no topo (o título já aparece grande no post). Gerado por ferramenta/story.js a partir do post.
