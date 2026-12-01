@@ -1,0 +1,55 @@
+# Rotina diária de Instagram do NFS-e Já
+
+Perfil: **@knauersolucoes** (página do sistema NFS-e Já, da Knauer Soluções e Tecnologia). Site: https://nfseja.com.br.
+**Postagem MANUAL**: o Metricool é só da CK. Esta rotina NÃO agenda nada; ela entrega no chat o post e o story prontos
+para o dono copiar e postar.
+
+## O que entregar todo dia (1 post + 1 story)
+1. Decidir o assunto do dia, nesta ordem de prioridade:
+   a) **Aviso urgente** que afeta quem emite nota pelo sistema: mudança de leiaute/data da NFS-e nacional (gov.br/nfse,
+      CGNFS-e, NT 009 e releases), NF-e/NFC-e (NTs do Portal Nacional/SVRS, regras que entram em vigor), reforma tributária
+      (IBS/CBS) no que muda a nota, adesão de municípios ao emissor nacional, prazos. Confirmar na fonte oficial
+      ou em duas fontes confiáveis; escrever com palavras próprias; corrigir exageros.
+   b) Senão, **módulo/recurso do sistema** (rodízio, ver a tabela abaixo e o publicados.md para não repetir em menos de 3 semanas).
+   c) Senão, **dica prática** de nota fiscal para o pequeno empresário (ex.: diferença entre NF-e e NFC-e, o que é o CSC,
+      quando a nota precisa do CPF, MEI e NFS-e nacional, como cancelar e prazo de cancelamento).
+2. Para notícia de legislação, dizer também como o NFS-e Já já atende (consultar o código em knauersolucoes-cmyk/nfseja
+   SÓ PARA LEITURA, ex.: src/ibscbs.js, src/comercio/nfe.js). Nunca prometer o que o sistema não faz.
+
+## Módulos que podem ser divulgados (só os que estão no site; recurso novo só depois que o dono liberar)
+| Assunto | Tela para a arte (pasta telas/) |
+|---|---|
+| NFS-e nacional em minutos (prestador de serviço, MEI/Simples/Presumido, cópia de nota, envio por WhatsApp/e-mail) | tela-nfse.jpg |
+| PDV / caixa com NFC-e (F2, teclado, Pix/cartão/dinheiro, sangria e fechamento) | tela-pdv.jpg |
+| NF-e de venda (pedido → nota, condições de pagamento, boleto/duplicatas) | tela-nfe.jpg |
+| Compras: importar o XML do fornecedor, estoque e custo atualizados, MD-e | tela-entrada.jpg |
+| Comandas e mesas (garçom no celular, impressão na cozinha/bar) | tela-mesas.jpg / cel-garcom.jpg |
+| Cardápio digital pelo QR Code da mesa e delivery por link | cel-cardapio.jpg / cel-pizza.jpg |
+| Disk entrega (gás, água, lanches) | tela-entregas.jpg |
+| Ordem de serviço (oficina, assistência técnica) | tela-os.jpg |
+| Painel / visão geral do sistema | tela-inicio.jpg |
+| Financeiro, contas a pagar/receber, relatórios para a contabilidade | sem tela (só itens) |
+
+## Regras
+- **Sem preços, valores ou promoções** na arte e na legenda (o preço muda; quem quiser vê no site).
+- Não citar concorrentes, nem clientes pelo nome, nem dados de clientes. Sem imagem de pessoas reais.
+- Nada de recurso que não esteja no site (o dono libera recurso novo quando quiser).
+- Linguagem simples, para o dono de comércio/prestador; sem jargão (explicar sigla na primeira vez).
+- Suporte: seg. a sex., 8h às 17h (se citar).
+
+## Como montar
+- Arte: escrever um JSON (ver o cabeçalho de `nfseja/ferramenta/arte.js`) e rodar
+  `cd nfseja/ferramenta && npm i && node arte.js spec.json` → `nfseja/artes/<slug>.jpg` (post 1080x1350) e
+  `nfseja/artes/<slug>-story.jpg` (story 1080x1920). slug = `AAAA-MM-DD-assunto`. **Olhar as duas imagens** antes de entregar
+  (texto cortado, tela ilegível → ajustar e gerar de novo).
+- Legenda: emoji no início, título curto, 2 a 4 pontos numerados (1️⃣ 2️⃣ 3️⃣), fecho
+  "Conheça e teste o NFS-e Já: link na bio 📲" e **no máximo 5 hashtags**, terminando em #nfseja #notafiscal.
+- Story: sem texto extra (a arte já diz "Confira o post completo no nosso perfil"); não escrever "link", seta ou "toque aqui".
+- Enviar as artes para a branch main deste repositório (ck-instagram), pasta nfseja/artes, e registrar em
+  `nfseja/publicados.md` (data, assunto, tipo aviso/módulo/dica, fontes). Nunca mexer na pasta da CK (artes/, ferramenta/,
+  publicados.md da raiz) nem no repositório nfseja (só leitura).
+
+## Entrega no chat (é o que o dono lê no celular)
+1. As duas imagens com SendUserFile (post e story), status proactive.
+2. A legenda pronta para copiar (SendUserMessage, em bloco de código), e uma linha: sugestão de horário (ex.: 12h–13h ou 18h–19h).
+3. Se o assunto for aviso com prazo, dizer a data e a fonte oficial em uma linha.

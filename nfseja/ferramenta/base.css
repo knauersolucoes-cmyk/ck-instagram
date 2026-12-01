@@ -1,0 +1,15 @@
+@font-face{font-family:M;font-weight:400;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--escuro:#011e4e;--escuro2:#0a2d6e;--azul:#0a5bd6;--verde:#02c580;--verde2:#078a5c;--claro:#e8f1ff}
+body{width:1080px;font-family:M,sans-serif;overflow:hidden}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden}
+.escuro{background:radial-gradient(900px 700px at 85% 5%,#0a5bd6aa 0%,transparent 60%),linear-gradient(160deg,#0a2d6e,#011e4e 70%);color:#fff}
+.pontos{position:absolute;width:150px;height:110px;background-image:radial-gradient(#ffffff40 3px,transparent 3.5px);background-size:22px 22px}
+h1{font-weight:900;line-height:.98;letter-spacing:-1px}
+.verde{color:var(--verde)}
+.tag{display:inline-block;background:var(--verde);color:var(--escuro);font-weight:800;font-size:28px;padding:12px 24px;border-radius:12px;letter-spacing:.5px}
+.logo{position:absolute;height:64px}
