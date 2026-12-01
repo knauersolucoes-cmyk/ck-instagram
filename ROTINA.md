@@ -36,3 +36,4 @@ Perfil: @ckgestaocontabil.es · Metricool: marca 8306437, fuso America/Sao_Paulo
 - Reels: NÃO agendar sem o usuário pedir. Formato preferido: gravação de tela (site oficial) com a voz do usuário; Claude faz roteiro e edição (legendas, zoom, abertura/fechamento). reel.js/trilha.py ficam como alternativa animada.
 
 - A pasta `nfseja/` é de OUTRA rotina (Instagram do NFS-e Já, @knauersolucoes): não mexer nela nem usar as artes dela aqui.
+- Carrossel de várias páginas: ferramenta/carrossel.js (exemplo em ferramenta/exemplo-carrossel.json).

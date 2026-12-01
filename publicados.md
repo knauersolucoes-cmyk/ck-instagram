@@ -22,3 +22,4 @@
 
 | 01/12/2026 | REEL: MEI 2027, 3 mudanças (limite 110 mil, 2 empregados, quem passou de 81 mil) | LC 238/2026, Res. CGSN 198/2026 (mesmas fontes do post de 28/11) |
 | 03/12/2026 | eSocial: jornada de 42h (EC 141/2026), S-2206 até 15/01/2027 | gov.br/esocial (notícia 27/11, atualizada 30/11), contabeis.com.br, jornalcontabil |
+| 03/12/2026 | Carrossel: cancelar nota em 2027 (multa 66%/33%, quando pode, devolução, carta de correção, notas de ajuste) | LC 214/2025 art. 341-G XVII (LC 227/2026) |
