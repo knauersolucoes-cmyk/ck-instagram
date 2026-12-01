@@ -34,3 +34,5 @@ Perfil: @ckgestaocontabil.es · Metricool: marca 8306437, fuso America/Sao_Paulo
 - Story: sem etiqueta/título pequeno no topo (o título já aparece grande no post). Gerado por ferramenta/story.js a partir do post.
 
 - Reels: NÃO agendar sem o usuário pedir. Formato preferido: gravação de tela (site oficial) com a voz do usuário; Claude faz roteiro e edição (legendas, zoom, abertura/fechamento). reel.js/trilha.py ficam como alternativa animada.
+
+- A pasta `nfseja/` é de OUTRA rotina (Instagram do NFS-e Já, @knauersolucoes): não mexer nela nem usar as artes dela aqui.
