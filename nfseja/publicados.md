@@ -8,3 +8,4 @@
 | 04/12/2026 | aviso | Reforma tributária: em 1º/01/2027 a CBS passa a ser cobrada e substitui PIS/Cofins; IBS em teste; NFS-e Já já emite no padrão novo | Agência Gov (nov/2026), Jornal Contábil |
 | 05/12/2026 | módulo | Comandas e mesas + cardápio digital QR (garçom no celular, consumo da mesa no caixa, NFC-e no fechamento) | telas cel-garcom.jpg e cel-cardapio.jpg |
 | 06/12/2026 | módulo | Compras: NF-e de compra buscada pelo CNPJ (MD-e) e importação do XML para estoque, custo e contas a pagar | código nfseja (src/mde/index.js, src/novidades.js); tela-entrada.jpg |
+| 07/12/2026 | módulo | Ordem de serviço (oficina/assistência: defeito, laudo, peças, serviços, técnico, fotos; no fechamento baixa do estoque, NF-e das peças e NFS-e dos serviços) | código nfseja (src/comercio/os.js, src/novidades.js); tela-os.jpg |
