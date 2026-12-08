@@ -9,3 +9,4 @@
 | 05/12/2026 | módulo | Comandas e mesas + cardápio digital QR (garçom no celular, consumo da mesa no caixa, NFC-e no fechamento) | telas cel-garcom.jpg e cel-cardapio.jpg |
 | 06/12/2026 | módulo | Compras: NF-e de compra buscada pelo CNPJ (MD-e) e importação do XML para estoque, custo e contas a pagar | código nfseja (src/mde/index.js, src/novidades.js); tela-entrada.jpg |
 | 07/12/2026 | módulo | Ordem de serviço (oficina/assistência: defeito, laudo, peças, serviços, técnico, fotos; no fechamento baixa do estoque, NF-e das peças e NFS-e dos serviços) | código nfseja (src/comercio/os.js, src/novidades.js); tela-os.jpg |
+| 08/12/2026 | módulo | NFS-e nacional sem portal travando (copiar nota anterior, PDF e XML por e-mail para o cliente com link de consulta) | código nfseja (src/rotas/empresa.js: /notas/:id/copiar e envio por e-mail); tela-nfse.jpg |
