@@ -10,3 +10,4 @@
 | 06/12/2026 | módulo | Compras: NF-e de compra buscada pelo CNPJ (MD-e) e importação do XML para estoque, custo e contas a pagar | código nfseja (src/mde/index.js, src/novidades.js); tela-entrada.jpg |
 | 07/12/2026 | módulo | Ordem de serviço (oficina/assistência: defeito, laudo, peças, serviços, técnico, fotos; no fechamento baixa do estoque, NF-e das peças e NFS-e dos serviços) | código nfseja (src/comercio/os.js, src/novidades.js); tela-os.jpg |
 | 08/12/2026 | módulo | NFS-e nacional sem portal travando (copiar nota anterior, PDF e XML por e-mail para o cliente com link de consulta) | código nfseja (src/rotas/empresa.js: /notas/:id/copiar e envio por e-mail); tela-nfse.jpg |
+| 09/12/2026 | módulo | Disk entrega sem caderninho (pedido por telefone impresso para o entregador, saiu/entregue, acerto do entregador no caixa) | código nfseja (src/comercio/entregas.js); tela-entregas.jpg |
