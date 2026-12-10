@@ -26,3 +26,4 @@
 | 08/12/2026 | Carrossel: juros e multa de mora entram na receita do Simples em 2027 (+ imagem para WhatsApp dos clientes) | Res. CGSN 196/2026 art. 7º I (revoga art. 2º §5º II da Res. 140), DOU 24/11/2026; rotajuridica.com.br; Valor (possível judicialização) |
 | 05/12/2026 | Reforma: erro de boa-fé em obrigação acessória do IBS/CBS sem multa em 2027 (PNCT) | Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026 (cgibs.gov.br); Agência Brasil 02/12; Fenacon |
 | 06/12/2026 | CBS: nota do pagamento antecipado em até 5 dias (Decreto 13.194/2026) | Decreto 13.194/2026 (DOU extra 02/12/2026, art. 11 do Regulamento da CBS); atlaspublico, carmelitas, ndmadvogados |
+| 10/12/2026 | CBS de 10,5% em 2027 aprovada pelo Senado (extra, 17h) | Agência Brasil 09/12, CNN Brasil 09/12 |
