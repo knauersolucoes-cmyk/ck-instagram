@@ -12,3 +12,4 @@
 | 08/12/2026 | módulo | NFS-e nacional sem portal travando (copiar nota anterior, PDF e XML por e-mail para o cliente com link de consulta) | código nfseja (src/rotas/empresa.js: /notas/:id/copiar e envio por e-mail); tela-nfse.jpg |
 | 09/12/2026 | módulo | Disk entrega sem caderninho (pedido por telefone impresso para o entregador, saiu/entregue, acerto do entregador no caixa) | código nfseja (src/comercio/entregas.js); tela-entregas.jpg |
 | 10/12/2026 | módulo | Do orçamento à NF-e (orçamento → pedido reserva estoque → Gerar NF-e; cancelamento e carta de correção) | código nfseja (src/comercio/pedidos.js, nfe.js, src/novidades.js); tela-nfe.jpg |
+| 11/12/2026 | módulo | Financeiro: fim do mês sem planilha (contas a pagar/receber automáticas das compras e vendas a prazo, caixa e bancos, relatório de receitas e despesas) | código nfseja (src/comercio/financeiro.js, src/novidades.js) |
