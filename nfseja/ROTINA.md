@@ -53,6 +53,7 @@ para o dono copiar e postar.
 - **Gancho**: título de até 10 palavras partindo de uma dor real do público (portal travando, caderninho, fim do mês sem saber o lucro…). Direto, sem clichê.
 - **Dicas para salvar**: cada ponto com no máximo 12 palavras, claro e fácil de aplicar.
 - **Prova social**: uma frase curta de confiança, SEM nome, número ou dado de cliente que não seja verdadeiro e confirmado pelo dono (ex.: "Usado por comércios e prestadores de todo o Brasil"). Na dúvida, perguntar ao dono antes de usar número.
+  Números liberados pelo dono (13/12/2026), os mesmos da página inicial do site: **+40 empresas usam o sistema; +125 NFS-e (+R$ 468 mil); +2,84 mil NFC-e (+R$ 1,12 milhão); +71 NF-e (+R$ 348 mil)**. Eles são atualizados no site (src/numerosSite.js no repo nfseja); conferir no site na data do post e usar sempre o valor atual. Se não der para abrir o site, usar a última versão registrada aqui e avisar o dono na entrega.
 - **CTA final**: chamada direta que puxe comentário ou salvamento (ex.: "Salve para não esquecer", "Comente NOTA que a gente te explica"), antes do fecho "Conheça e teste o NFS-e Já: link na bio 📲".
 
 ## Entrega diária (a partir de 13/12/2026)
