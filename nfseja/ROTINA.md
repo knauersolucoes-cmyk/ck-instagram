@@ -49,6 +49,18 @@ para o dono copiar e postar.
   `nfseja/publicados.md` (data, assunto, tipo aviso/módulo/dica, fontes). Nunca mexer na pasta da CK (artes/, ferramenta/,
   publicados.md da raiz) nem no repositório nfseja (só leitura).
 
+## Fórmulas de conteúdo (aprovadas pelo dono em 13/12/2026)
+- **Gancho**: título de até 10 palavras partindo de uma dor real do público (portal travando, caderninho, fim do mês sem saber o lucro…). Direto, sem clichê.
+- **Dicas para salvar**: cada ponto com no máximo 12 palavras, claro e fácil de aplicar.
+- **Prova social**: uma frase curta de confiança, SEM nome, número ou dado de cliente que não seja verdadeiro e confirmado pelo dono (ex.: "Usado por comércios e prestadores de todo o Brasil"). Na dúvida, perguntar ao dono antes de usar número.
+- **CTA final**: chamada direta que puxe comentário ou salvamento (ex.: "Salve para não esquecer", "Comente NOTA que a gente te explica"), antes do fecho "Conheça e teste o NFS-e Já: link na bio 📲".
+
+## Entrega diária (a partir de 13/12/2026)
+Além do post (1080x1350) e do story (1080x1920), entregar também, do mesmo assunto:
+1. **Carrossel de 5 slides** (1080x1350 cada, mesmo padrão visual): 1 = gancho; 2 a 4 = uma dica por slide; 5 = prova social + CTA. Arquivos `nfseja/artes/<slug>-carrossel-1.jpg` … `-5.jpg`.
+2. **Roteiro curto de Reels** (7 a 30 s) no chat: gancho falado nos 2 primeiros segundos, a dica, CTA para comentar ou salvar; com texto na tela por cena.
+Tudo entregue no chat para o dono postar manualmente.
+
 ## Entrega no chat (é o que o dono lê no celular)
 1. As duas imagens com SendUserFile (post e story), status proactive.
 2. A legenda pronta para copiar (SendUserMessage, em bloco de código), e uma linha: sugestão de horário (ex.: 12h–13h ou 18h–19h).
