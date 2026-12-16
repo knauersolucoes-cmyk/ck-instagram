@@ -17,3 +17,4 @@
 | 13/12/2026 | dica | Errou a nota? Prazos: NFC-e 30 min, NF-e 24 h, carta de correção 30 dias, depois devolução; sistema mostra o prazo (post, story, carrossel 5 slides, roteiro de Reels) | código nfseja (src/comercio/nfe.js prazoCancelamento, src/server.js prazoCancel) |
 | 14/12/2026 | módulo | Delivery pelo link (cliente pede pelo cardápio no celular com taxa do bairro, loja aceita/recusa, imprime e acompanha; aviso no WhatsApp com o módulo) — post, story, carrossel, Reels | código nfseja (src/comercio/delivery.js) |
 | 15/12/2026 | dica | MEI: quando emitir nota (CNPJ obrigatória; pessoa física se pedir; NFS-e do MEI pelo emissor nacional em qualquer cidade) — post, story, carrossel, Reels | site nfseja (views/site/municipios.ejs); regras gerais do MEI |
+| 16/12/2026 | módulo | Painel do sistema (vendas do dia, faturamento do mês, caixa/bancos, a receber/a pagar com vencidos, alerta de estoque mínimo) — post, story, carrossel, Reels | tela-inicio.jpg |
