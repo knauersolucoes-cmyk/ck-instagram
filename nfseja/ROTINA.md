@@ -72,3 +72,4 @@ Tudo entregue no chat para o dono postar manualmente.
 - Indicar o caminho no próprio slide/arte (ex.: "Comércio › Relatórios › Contabilidade"), com destaque no ponto da tela que importa (recorte, zoom ou seta).
 - Variar o tema: notícia fiscal quando houver, senão um **diferencial** do sistema mostrado na prática (onde olha, como faz), e não apenas a lista de recursos.
 - Telas novas: gerar do sistema rodando local (ambiente de teste do repo nfseja, dados fictícios) e salvar em nfseja/telas/. Nunca usar print com dados de cliente.
+- PDV: os clientes usam o PDV online (navegador). Sem internet o caixa não funciona; não prometer "caiu a internet, continue vendendo". Contingência da NFC-e só quando a SEFAZ cai (dono, 19/12/2026).
