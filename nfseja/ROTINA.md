@@ -66,3 +66,9 @@ Tudo entregue no chat para o dono postar manualmente.
 1. As duas imagens com SendUserFile (post e story), status proactive.
 2. A legenda pronta para copiar (SendUserMessage, em bloco de código), e uma linha: sugestão de horário (ex.: 12h–13h ou 18h–19h).
 3. Se o assunto for aviso com prazo, dizer a data e a fonte oficial em uma linha.
+
+## Sempre mostrar o sistema (pedido do dono em 21/12/2026)
+- Todo post, story e carrossel mostra **pelo menos uma parte da tela do sistema** (print com dados fictícios), não só texto. Mesmo nas dicas: mostrar onde se faz aquilo no NFS-e Já e como.
+- Indicar o caminho no próprio slide/arte (ex.: "Comércio › Relatórios › Contabilidade"), com destaque no ponto da tela que importa (recorte, zoom ou seta).
+- Variar o tema: notícia fiscal quando houver, senão um **diferencial** do sistema mostrado na prática (onde olha, como faz), e não apenas a lista de recursos.
+- Telas novas: gerar do sistema rodando local (ambiente de teste do repo nfseja, dados fictícios) e salvar em nfseja/telas/. Nunca usar print com dados de cliente.
